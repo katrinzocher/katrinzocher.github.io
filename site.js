@@ -45,7 +45,7 @@ function workList(){
  return `<div class="work-actions"><button type="button" id="toggle-studies">Expand all summaries</button></div>
  ${funded.length?`<div class="funded">
  <div class="grant"><strong>Hospital Productivity, Structural Reforms, and Innovation</strong>
- <p>The OeNB Jubiläumsfonds awarded €297,340 for the three hospital studies together.</p></div>
+ <p>I am the <b>principal investigator (PI)</b> for this project. The OeNB Jubiläumsfonds awarded €297,340 to fund all three hospital studies.</p></div>
  ${funded.map(entry).join("")}</div>`:""}
  ${others.map(entry).join("")}`;
 }
