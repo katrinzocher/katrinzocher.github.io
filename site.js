@@ -115,3 +115,28 @@ document.addEventListener("click",e=>{
  if(b.dataset.zoom){$("#zoom div").innerHTML=visual(items[b.dataset.zoom]);$("#zoom").showModal()}
 });
 render();
+// GoatCounter
+if (location.hostname === "katrinzocher.github.io") {
+  window.goatcounter = { no_onload: true };
+  const script = document.createElement("script");
+  script.src = "https://gc.zgo.at/count.js";
+  script.dataset.goatcounter = "https://katrinzocher.goatcounter.com/count";
+
+  const pending = [];
+  let previous;
+  function countPage() {
+    if (page === previous) return;
+    previous = page;
+    const view = { path: page === "home" ? "/" : "/#" + page, title: document.title };
+    if (window.goatcounter.count) window.goatcounter.count(view);
+    else pending.push(view);
+  }
+
+  script.onload = () => {
+    for (const view of pending) window.goatcounter.count(view);
+    pending.length = 0;
+  };
+  countPage();
+  window.addEventListener("hashchange", countPage);
+  document.head.appendChild(script);
+}
