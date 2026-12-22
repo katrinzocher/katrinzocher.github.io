@@ -2,7 +2,7 @@
 const biography = "I am a health economist and health service researcher. I use applied microeconomics to study how patients, providers, and payers interact to shape care and health, and how policy changes these outcomes. My current work focuses on hospital productivity, structural reforms, innovation and child health. I also work with health care partners in Upper Austria on questions that arise in everyday care.";
 const personal = {
   intro: "Outside my research, I enjoy hosting a wide range of events, including readings and poetry slams.",
-  event: "In December 2026, I hosted the tenth “Poetry Slam gegen Gewalt gegen Frauen” at Musiktheater Linz.",
+  event: "In December 2026, I hosted the tenth “Poetry Slam Against Violence Against Women” at Musiktheater Linz. This event is funded by the City of Linz’s Women’s Office and was organized in collaboration with Musiktheater Linz and voiceevents. ",
   video: "https://dorftv.at/video/49489",
   photo: "Foto_moderation.png",
   alt: "Katrin Zocher speaking into a microphone on stage at Musiktheater Linz"
