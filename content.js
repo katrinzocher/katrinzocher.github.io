@@ -1,5 +1,5 @@
 // Home and Personal • edit the text inside each pair of quotation marks.
-const biography = "I am a health economist and health care researcher. I use applied microeconomics to study how patients, providers and payers interact to shape care and health, and how policy changes these outcomes. My current work focuses on hospital productivity, structural reforms, innovation and child health. I also work with health care partners in Upper Austria on questions that arise in everyday care.";
+const biography = "I am a health economist and health service researcher. I use applied microeconomics to study how patients, providers and payers interact to shape care and health, and how policy changes these outcomes. My current work focuses on hospital productivity, structural reforms, innovation and child health. I also work with health care partners in Upper Austria on questions that arise in everyday care.";
 const personal = {
   intro: "Outside my research, I enjoy hosting a wide range of events, including readings and poetry slams.",
   event: "In December 2026, I hosted the tenth “Poetry Slam gegen Gewalt gegen Frauen” at Musiktheater Linz.",
