@@ -37,7 +37,7 @@ const researchProjects = [
  {id:"sponsored-trials",section:"work",meta:"Pharmaceutical markets",title:"Seeding the Market: Sponsored Clinical Trials and Drug Prescribing Behavior in Hospitals",
  authors:"Katrin Zocher",
  description:"Are patients more likely to leave hospital with a prescription for a company’s drug if their ward runs a trial sponsored by that company? We compare discharge prescriptions for acute patients assigned to wards that do and do not conduct the sponsor’s trials. We examine when prescribing patterns change and what those changes mean for generic use, spending and patient outcomes."},
- {id:"physician-firm",section:"work",meta:"Pharmaceutical markets",title:"Physician–Firm Relationships and Market Power in Pharmaceutical Markets",
+ {id:"physician-firm",section:"work",meta:"Pharmaceutical markets",title:"Big Pharma: Physician–Firm Relationships and Market Power in Pharmaceutical Markets",
  authors:"Alexander Ahammer, Flora Stiftinger & Katrin Zocher",
  description:"Do relationships with physicians give pharmaceutical firms market power? We use drug approval and prescribing records to identify physicians who consistently favour a firm’s products after accounting for active ingredients, available alternatives and patient characteristics. We ask whether these physicians adopt the firm’s new drugs sooner, whether that depends on how innovative the drug is, and whether they switch more slowly when competitors or generics enter. We then compare patient outcomes and spending to assess when these ties speed access to valuable treatments and when they delay a switch to less expensive alternatives."}
 ];
